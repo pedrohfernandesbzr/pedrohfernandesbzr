@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro Henrique Fernandes Bezerra</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Configuração do Tailwind -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        slate: {
+                            950: '#090d16',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Padrão de grade arquitetônica minimalista */
+        .bg-arch-grid {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+        }
+        .dark .bg-arch-grid {
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased selection:bg-blue-600 selection:text-white transition-colors duration-300 bg-arch-grid">
+
+    <!-- ===================================================================== -->
+    <!-- CABEÇALHO / NAVEGAÇÃO                                                 -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-slate-50/80 dark:bg-slate-950/80 border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
+        <div class="max-w-3xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+            
+            <!-- Monograma -->
+            <a href="#" class="flex items-center gap-2.5 group" aria-label="Início">
+                <div class="w-8 h-8 rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-950 flex items-center justify-center font-mono font-semibold text-xs tracking-tighter group-hover:bg-blue-600 dark:group-hover:bg-blue-500 dark:group-hover:text-white transition-colors">
+                    PH
+                </div>
+            </a>
+
+            <!-- Links de Navegação & Toggle de Tema -->
+            <div class="flex items-center gap-6">
+                <nav class="flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-400">
+                    <a href="#sobre" class="hover:text-slate-950 dark:hover:text-white transition-colors">Sobre</a>
+                    <a href="#contato" class="hover:text-slate-950 dark:hover:text-white transition-colors">Contato</a>
+                </nav>
+
+                <button id="theme-toggle" aria-label="Alternar tema claro ou escuro" class="p-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-slate-300 dark:hover:border-slate-700 transition-all">
+                    <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
+                    <i data-lucide="moon" class="w-4 h-4 block dark:hidden text-slate-700"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- CONTEÚDO PRINCIPAL (HERO & RESUMO EDITÁVEL)                           -->
+    <!-- ===================================================================== -->
+    <main class="flex-1 flex items-center">
+        <section id="sobre" class="w-full max-w-3xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+            
+            <!-- Badge de Status Minimalista -->
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm mb-7">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span class="font-mono text-xs text-slate-600 dark:text-slate-400">
+                    Página pessoal • Em construção
+                </span>
+            </div>
+
+            <!-- Nome Principal -->
+            <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight text-slate-950 dark:text-white leading-[1.15] mb-8">
+                Pedro Henrique Fernandes Bezerra
+            </h1>
+
+            <!-- ================================================================= -->
+            <!-- [EDITAR AQUI] SEÇÃO DE RESUMO / BIO                               -->
+            <!-- Substitua o texto dentro da tag <p> abaixo pela sua apresentação  -->
+            <!-- ================================================================= -->
+            <div class="p-6 sm:p-8 rounded-2xl bg-white/90 dark:bg-slate-900/80 border border-slate-200/90 dark:border-slate-800 shadow-sm">
+                <div class="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-3">
+                    <i data-lucide="file-text" class="w-3.5 h-3.5 text-blue-600 dark:text-blue-400"></i>
+                    <span>Sobre</span>
+                </div>
+                
+                <p id="bio-summary" class="text-base sm:text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
+                    Um pequeno resumo sobre mim. Editarei este espaço em breve.
+                </p>
+            </div>
+            <!-- ================================================================= -->
+            <!-- FIM DA SEÇÃO DE RESUMO / BIO                                      -->
+            <!-- ================================================================= -->
+
+        </section>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- RODAPÉ / CONTATO E LINKS                                              -->
+    <!-- ===================================================================== -->
+    <footer id="contato" class="border-t border-slate-200/80 dark:border-slate-800/80 bg-white/50 dark:bg-slate-950/50 backdrop-blur-sm">
+        <div class="max-w-3xl mx-auto px-5 sm:px-8 py-10">
+            
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+                
+                <!-- Links Sociais (Edite os atributos href com seus perfis reais) -->
+                <div class="flex flex-wrap items-center gap-3">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm font-medium text-slate-700 dark:text-slate-300 hover:border-blue-500 dark:hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition-all">
+                        <i data-lucide="github" class="w-4 h-4"></i>
+                        <span>GitHub</span>
+                    </a>
+
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm font-medium text-slate-700 dark:text-slate-300 hover:border-blue-500 dark:hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition-all">
+                        <i data-lucide="linkedin" class="w-4 h-4"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+
+                <!-- Botão para Copiar E-mail (Edite o e-mail no atributo data-email) -->
+                <button onclick="copyEmail()" id="copy-email-btn" data-email="seu.email@exemplo.com" class="inline-flex items-center justify-between sm:justify-start gap-2.5 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 text-sm font-medium hover:bg-blue-600 dark:hover:bg-blue-500 dark:hover:text-white transition-all shadow-sm">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                    <span id="copy-email-label">Copiar E-mail</span>
+                </button>
+
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-200/60 dark:border-slate-800/60 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+                <p>© <span id="current-year"></span> Pedro Henrique Fernandes Bezerra</p>
+                <p class="font-mono">Hospedado via GitHub Pages</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- SCRIPTS                                                               -->
+    <!-- ===================================================================== -->
+    <script>
+        // Renderiza os ícones Lucide
+        lucide.createIcons();
+
+        // Atualiza o ano automaticamente no rodapé
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Gerenciamento de Tema (Claro / Escuro)
+        const htmlEl = document.documentElement;
+        const themeToggleBtn = document.getElementById('theme-toggle');
+
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlEl.classList.add('dark');
+        } else {
+            htmlEl.classList.remove('dark');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            htmlEl.classList.toggle('dark');
+            localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+        });
+
+        // Função para copiar e-mail (compatível com iframes e GitHub Pages)
+        function copyEmail() {
+            const btn = document.getElementById('copy-email-btn');
+            const label = document.getElementById('copy-email-label');
+            const email = btn.getAttribute('data-email');
+
+            const tempInput = document.createElement('input');
+            tempInput.value = email;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            label.textContent = 'E-mail Copiado!';
+            setTimeout(() => {
+                label.textContent = 'Copiar E-mail';
+            }, 2200);
+        }
+    </script>
+</body>
+</html>
